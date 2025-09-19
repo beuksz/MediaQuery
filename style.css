@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+@media (min-width:300px) and (max-width:500px) {
+    #section-header {
+        width: 100vw;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 10vh;
+    }
+}
+
+#section-body {
+    width: 100vw;
+    height: 80vh;
+    background-color: #B5B6F2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#form {
+    background-color: white;
+    width: 60vw;
+    height: 60vh;
+}
+
+#titles h1 {
+    font-size: 22px;
+    text-align: center;
+    margin-top: 2vh;
+}
+
+#titles p {
+    font-size: 14px;
+    margin-top: 1vh;
+    text-align: center;
+}
+
+#titles a {
+    color: black;
+}
+
+#inputs {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    height: 40vh;
+
+}
+
+#inputs label {
+    font-weight: bold;
+    font-size: 12px;
+    margin-left: 5vw;
+}
+
+#inputs input {
+    width: 50vw;
+    margin-left: 5vw;
+    border: none;
+    outline: none;
+    height: 5vh;
+    background-color: #e8e6e6;
+    border-radius: 5px;
+    margin-top: 2vh;
+}
+
+#inputs input::placeholder {
+    color: #a4a3a3;
+    padding-left: 3vw;
+}
+
+#inputs a {
+    margin-left: 5vw;
+    font-size: 12px;
+    color: black;
+    margin-top: 2vh;
+    font-weight: 600;
+}
+
+#inputs button {
+    height: 5vh;
+    width: 50vw;
+    margin-left: 5vw;
+    margin-top: 3vh;
+    background-color: #C92071;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+#login {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+#login p {
+    font-size: 12px;
+    text-align: center;
+}
+
+#images{
+    margin-top: 2vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2vw;
+}
+
+#images img{
+    width: 3vw;
+    height: 2.5vh;
+    
+}
+
+#section-fullter{
+    background-color: black;
+}
